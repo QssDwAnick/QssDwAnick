@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+![打字机欢迎语](https://readme-typing-svg.demolab.com/?size=21&duration=2600&pause=1000&color=EF706D&width=340&height=42&separator=%3B&lines=I+need+an+inspiration.)
+
+![常用工具](https://skillicons.dev/icons?i=github,git,vscode,codex&theme=dark&perline=8)
+
+![GitHub 统计](https://github-readme-stats.vercel.app/api?username=QssDwAnick&show_icons=true&theme=tokyonight&hide_border=true)
+
+![贪吃蛇贡献动画](./profile-snake.svg)
