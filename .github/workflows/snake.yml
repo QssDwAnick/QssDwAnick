@@ -1,0 +1,36 @@
+name: Profile snake
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/snake.yml']
+  schedule:
+    - cron: '23 18 * * *'
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            profile-snake.svg?color_snake=#ff706b&color_dots=#827f9f,#c5acef,#a576de,#8746c4,#64319c
+      - name: Save changed animation
+        run: |
+          test -s profile-snake.svg
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- profile-snake.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update profile snake" -- profile-snake.svg
+            git push origin HEAD:main
+          fi
