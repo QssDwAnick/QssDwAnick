@@ -1,23 +1,14 @@
-## Hi there 👋
-<img src="./night.png" width="100%" />
-<!--
-**QssDwAnick/QssDwAnick** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com/?font=Nunito&weight=600&size=20&duration=2600&pause=1800&color=B9B3F6&vCenter=true&width=340&height=42&lines=I+need+an+inspiration.">
+  <img alt="打字机欢迎语" src="https://readme-typing-svg.demolab.com/?font=Nunito&weight=600&size=20&duration=2600&pause=1800&color=6554A6&vCenter=true&width=340&height=42&lines=I+need+an+inspiration.">
+</picture>
 
-Here are some ideas to get you started:
+![QssDwAnick](./night.png)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-![打字机欢迎语](https://readme-typing-svg.demolab.com/?size=21&duration=2600&pause=1000&color=EF706D&width=340&height=42&separator=%3B&lines=I+need+an+inspiration.)
-
-![常用工具](https://skillicons.dev/icons?i=github,git,vscode,codex&theme=dark&perline=8)
+![常用工具](https://skillicons.dev/icons?i=github,git,vscode&theme=dark&perline=8)
 
 ![GitHub 统计](https://github-readme-stats.vercel.app/api?username=QssDwAnick&show_icons=true&theme=tokyonight&hide_border=true)
 
 ![贪吃蛇贡献动画](./profile-snake.svg)
+
+![访问计数](https://komarev.com/ghpvc/?username=QssDwAnick&color=b45268&style=flat-square&label=Views)
